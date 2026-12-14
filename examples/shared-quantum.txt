@@ -1,0 +1,3 @@
+Quantum mechanics notes
+	Reading [[Hamiltonian]]
+	Direct stable link: [[shared-physics.txt#hamiltonian|Hamiltonian definition]]

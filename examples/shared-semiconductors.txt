@@ -1,0 +1,3 @@
+Semiconductor notes
+	Carrier statistics: [[Carrier concentration]]
+	Hamiltonian reference: [[shared-physics.txt#hamiltonian|Hamiltonian]]

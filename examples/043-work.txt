@@ -1,0 +1,4 @@
+Work
+	[ ] Review detector model #urgent
+	[ ] Draft weekly progress report #medium
+	Research context: [[043-research.txt#bandgap|Bandgap notes]]

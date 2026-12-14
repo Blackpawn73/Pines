@@ -1,0 +1,5 @@
+Physics definitions
+	Hamiltonian ^hamiltonian
+		$\hat{H}\psi = E\psi$
+	Carrier concentration ^carrier-concentration
+		$n_i^2 = N_c N_v e^{-E_g/kT}$

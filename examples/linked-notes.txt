@@ -1,0 +1,18 @@
+Scientific notebook
+	Start here
+		Press F7 for the mind map, then * to expand all, f to focus a branch, Esc to return.
+		Select this bullet and press Ctrl+L: [[#hamiltonian|Hamiltonian]]
+		Open another outline: [[linear-algebra.txt#eigenvalues|Eigenvalues and eigenvectors]]
+	Quantum mechanics
+		Hamiltonian ^hamiltonian
+			$\hat{H}\psi = E\psi$
+			Related concept: [[linear-algebra.txt#eigenvalues|Eigenvalues]]
+		Schrödinger equation ^schrodinger
+			See [[#hamiltonian|energy operator]]
+	Semiconductor physics
+		Intrinsic carrier concentration ^intrinsic
+			$n_i^2 = N_c N_v e^{-E_g/kT}$
+			Related topic: [[Scientific notebook:Quantum mechanics:Hamiltonian|Quantum energy levels]]
+	Research actions
+		[ ] Derive intrinsic carrier density #high
+		[ ] Review [[#hamiltonian|Hamiltonian]] #medium

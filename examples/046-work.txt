@@ -1,0 +1,9 @@
+Detector research @research @ASTR
+	[ ] Validate optical calibration #urgent
+	[ ] Review electron simulation #high
+	[x] Finish responsivity plots #urgent
+	Read [[046-physics.txt#hamiltonian|Hamiltonian]]
+Teaching @TUT
+	[ ] Prepare radiation detector exercises #medium
+Personal @private
+	[ ] Organize notes #low

@@ -1,0 +1,6 @@
+Quantum mechanics @TUT @study
+	Operators ^operators
+		Hamiltonian $\hat{H}\psi = E\psi$
+		[ ] Derive expectation value @study #medium
+	Linear algebra
+		[ ] Review eigenvectors @study

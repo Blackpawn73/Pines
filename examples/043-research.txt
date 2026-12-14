@@ -1,0 +1,4 @@
+Research
+	Bandgap notes ^bandgap
+		[ ] Check literature on intrinsic carriers #high
+		[ ] Revisit $n_i^2=N_c N_v e^{-E_g/kT}$ #low

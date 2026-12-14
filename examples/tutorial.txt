@@ -1,0 +1,29 @@
+Welcome to Pines, a small outliner in the spirit of Tines and hnb
+	Every line is a node, and nodes nest: this node is a child of the one above
+	+ marks a folded node with children, - an unfolded one, * a leaf
+	Right steps into a folded node without unfolding it; Left goes back up
+Moving around
+	Up and Down go to the previous and next row
+	PgUp and PgDn move a page, Home and End to the first and last row
+	Left goes to the parent, Right to the first child
+	+ unfolds the node under the cursor, - folds it
+Editing
+	Enter edits the text: Enter again keeps it, Esc cancels
+	Ins or ^O adds a node below the cursor, ^N adds a child
+	Right on a node without children also adds a child
+	Esc while typing a new node's text takes the node away again
+	Del deletes a node and everything under it (it asks first)
+	Tab or > moves a node under the node above it
+	Shift-Tab or < moves it back out, to just after its parent
+Todo lists
+	^T adds or removes a checkbox, ^D ticks or unticks it
+	[ ] an open item
+	[x] a finished item
+	Typing "[ ] " at the start of a text also adds a checkbox
+Files
+	^S or F2 saves; ^Q quits and offers to save any changes
+	The file is plain text: one line per node, one tab per level
+		So it opens in any text editor and diffs well under version control
+	Folds are not saved: an outline always opens folded
+
+F1 or ? shows all the keys

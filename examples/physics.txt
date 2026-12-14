@@ -1,0 +1,43 @@
+About this file
+	Formulas are LaTeX between dollar signs, rendered as Unicode
+	F4 switches the whole outline between rendered math and LaTeX source
+	Enter edits a node's LaTeX source; Enter again renders it
+	Prices stay plain text: the cable costs $5 and the adapter $10
+	Where a dollar sign is ambiguous, backslash-parentheses are safest: \(x \ge 0\)
+	LaTeX outside the supported subset stays as written: $\binom{n}{k}$
+Semiconductor physics
+	Drift-diffusion current: $J_n = qn\mu_n E + qD_n\frac{dn}{dx}$
+	Einstein relation: $\frac{D_n}{\mu_n} = \frac{kT}{q}$
+	Diffusion length: $L_n = \sqrt{D_n\tau_n}$
+	Intrinsic carrier density: $n_i^2 = N_c N_v e^{-E_g/kT}$
+	Poisson: $\nabla^2\phi = -\frac{\rho}{\epsilon}$
+	Continuity: $\frac{\partial n}{\partial t} = \frac{1}{q}\nabla\cdot\mathbf{J}_n + G - R$
+	Ideal diode: $I = I_s\left(e^{qV/kT} - 1\right)$
+	[ ] Check $L_n = \sqrt{D_n\tau_n}$ against the TCAD run #high
+Quantum mechanics
+	$$i\hbar\frac{\partial\psi}{\partial t} = \hat{H}\psi$$
+	Hamiltonian: $\hat{H} = -\frac{\hbar^2}{2m}\nabla^2 + V(\mathbf{r})$
+	Expectation value: $\langle\psi|\hat{H}|\psi\rangle$
+	Canonical commutator: $[\hat{x}, \hat{p}] = i\hbar$
+	Uncertainty: $\sigma_x\sigma_p \ge \frac{\hbar}{2}$
+	Harmonic oscillator: $E_n = \hbar\omega\left(n + \frac{1}{2}\right)$
+	Qubit: $|\psi\rangle = \alpha|0\rangle + \beta|1\rangle$ with $|\alpha|^2 + |\beta|^2 = 1$
+	Normalization: $\int_{-\infty}^{\infty}|\psi(x)|^2\,dx = 1$
+	Infinite well: $\psi_n(x) = \sqrt{\frac{2}{L}}\sin\frac{n\pi x}{L}$
+	[ ] Derive the ladder operators: $\hat{a}^\dagger|n\rangle = \sqrt{n+1}\,|n+1\rangle$ #medium
+Optics
+	Snell's law: $n_1\sin\theta_1 = n_2\sin\theta_2$
+	Thin lens: $\frac{1}{f} = \frac{1}{d_o} + \frac{1}{d_i}$
+	Grating equation: $d\sin\theta = m\lambda$
+	Beer-Lambert: $I(z) = I_0 e^{-\alpha z}$
+	Rayleigh criterion: $\theta_R \approx 1.22\frac{\lambda}{D}$
+	Photon energy: $E = h\nu = \frac{hc}{\lambda}$
+Electromagnetism
+	Gauss: $\nabla\cdot\mathbf{E} = \frac{\rho}{\varepsilon_0}$
+	No magnetic monopoles: $\nabla\cdot\mathbf{B} = 0$
+	Faraday: $\nabla\times\mathbf{E} = -\frac{\partial\mathbf{B}}{\partial t}$
+	Ampère-Maxwell: $\nabla\times\mathbf{B} = \mu_0\mathbf{J} + \mu_0\varepsilon_0\frac{\partial\mathbf{E}}{\partial t}$
+	Lorentz force: $\mathbf{F} = q(\mathbf{E} + \mathbf{v}\times\mathbf{B})$
+	Vector potential: $\vec{B} = \nabla\times\vec{A}$
+	Speed of light: $c = \frac{1}{\sqrt{\mu_0\varepsilon_0}}$
+	[ ] Redo the skin depth estimate: $\delta = \sqrt{\frac{2}{\omega\mu\sigma}}$ #low

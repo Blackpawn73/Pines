@@ -1,0 +1,6 @@
+Linear algebra
+	Eigenvalues and eigenvectors ^eigenvalues
+		$A\mathbf{v} = \lambda\mathbf{v}$
+		Application: [[linked-notes.txt#hamiltonian|Hamiltonian]]
+	Inner products ^inner-product
+		$\langle u|v\rangle$

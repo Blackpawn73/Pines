@@ -1,0 +1,11 @@
+Photons
+	Shot noise ^shot-noise
+		Count $N = 100$
+		Noise $\sigma = \sqrt{N} = 10$
+		SNR $N / \sigma = 10$
+	Quantum efficiency
+		Detected fraction $\eta = 0.8$
+Lecture
+	Revisit [[#shot-noise|shot noise]]
+	[ ] Plot noise versus signal #high
+	[ ] Try 400 photons

@@ -1,0 +1,9 @@
+Wiki link creation demo
+	Select a bullet containing a wiki link and press Ctrl+L to follow it.
+	Missing titles offer B for a bullet and P for a separate page.
+	Try creating a bullet: [[Carrier transport]]
+	Try creating a linked page: [[Hamiltonian methods]]
+	Path target can create nested bullets: [[Physics:Semiconductors:Carrier lifetime]]
+	An explicit filename creates only a page: [[research-ideas.txt]]
+	Press Ctrl+B to return after following a link. F8 shows backlinks.
+	Simply typing a [[Future idea]] link does not create a page.

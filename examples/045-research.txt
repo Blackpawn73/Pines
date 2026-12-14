@@ -1,0 +1,13 @@
+Broadband detectors @ASTR @research
+	Silicon photodiodes
+		[ ] Compare dark current #high @experiments
+		Carrier lifetime $\tau_n = \frac{L_n^2}{D_n}$
+	Electron microscopy
+		[ ] Verify charge collection @simulation #urgent
+		Link to [[045-quantum.txt#operators|quantum operators]]
+Physics course @TUT @teaching
+	Radiation detectors
+		[ ] Prepare new exercise @teaching #medium
+		Responsivity and QE
+Personal @private
+	[ ] Organize library #low
