@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pines"
+dynamic = ["version"]
+description = "A plain-text terminal outliner with wiki links, math and mind maps"
+license = {file = "LICENSE"}
+authors = [{name = "Padmakumar R. Rao"}]
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = []  # curses ships with Python on Linux and macOS
+classifiers = [
+    "Environment :: Console :: Curses",
+    "Operating System :: POSIX",
+    "Programming Language :: Python :: 3",
+    "Topic :: Text Editors",
+]
+
+[project.scripts]
+pines = "pines.__main__:main"
+
+[tool.setuptools]
+packages = ["pines"]
+
+[tool.setuptools.dynamic]
+version = { attr = "pines.__version__" }
+
+[project.urls]
+Repository = "https://github.com/Blackpawn73/Pines"
+Issues = "https://github.com/Blackpawn73/Pines/issues"

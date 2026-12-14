@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use Pines in your research or teaching, please cite this software."
+type: software
+title: "Pines — A plain-text outliner for the terminal"
+authors:
+  - family-names: Rao
+    given-names: "Padmakumar R."
+    website: https://ei.tudelft.nl/People/bio.php?id=818
+repository-code: https://github.com/Blackpawn73/Pines
+url: https://github.com/Blackpawn73/Pines/releases/tag/v0.4.10
+version: "0.4.10"
+date-released: "2026-12-14"
+license: MIT
